@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #09090b;
+    --foreground: #fafafa;
+    
+    --card: #18181b;
+    --card-foreground: #fafafa;
+    
+    --primary: #3b82f6; /* Blue-500 */
+    --primary-foreground: #ffffff;
+    
+    --destructive: #ef4444; /* Red-500 */
+    --destructive-foreground: #fafafa;
+    
+    --success: #22c55e; /* Green-500 */
+    --success-foreground: #ffffff;
+    
+    --border: #27272a;
+    --input: #27272a;
+    --ring: #3b82f6;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--background)] text-[var(--foreground)] antialiased font-sans;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-xl;
+  }
+  .glass-card {
+    @apply bg-zinc-900/50 backdrop-blur-sm border border-zinc-800 shadow-xl rounded-xl;
+  }
+}
